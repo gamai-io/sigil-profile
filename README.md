@@ -1,7 +1,7 @@
 [![PyPI](https://img.shields.io/pypi/v/sigil-profile.svg)](https://pypi.org/project/sigil-profile/)
 [![CI](https://github.com/gamai-io/sigil-profile/actions/workflows/ci.yml/badge.svg)](https://github.com/gamai-io/sigil-profile/actions/workflows/ci.yml)
 
-> **Live evidence dashboard:** https://gamai-io.github.io/demo/
+> **Live evidence dashboard:** https://demo.gamai.io/
 > **Install:** `pip install sigil-profile`
 >
 > **Start here if you are new:** [`gama-mandate`](https://pypi.org/project/gama-mandate/) — sign a business commitment, execute it once, prove it offline.
