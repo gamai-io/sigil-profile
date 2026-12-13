@@ -258,3 +258,6 @@ Apache-2.0. See `LICENSE`.
 Both, deliberately: receipts are the unit a customer can adopt alone `sigil/verify.py` is ~100 lines and re-derives every check locally, while
 the fleet audit is what they buy once the receipts exist. Selling only the suite would hide the one
 artefact that proves the claim; selling only receipts leaves the replay and the audit unsold.
+
+<!-- registry ownership: the MCP registry checks this line against the PyPI package -->
+mcp-name: io.github.gamai-io/sigil-profile

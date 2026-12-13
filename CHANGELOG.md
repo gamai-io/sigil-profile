@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.22.16 — 2026-12-13
+
+- README carries `mcp-name: io.github.gamai-io/sigil-profile`, the line the official MCP registry checks
+  against the PyPI package before accepting the entry. No code change.
+
+
 ## 0.22.14 — 2026-12-03
 
 - The lease loop renewed only when fewer than 1500 ms remained, but it wakes every 2000 ms:
