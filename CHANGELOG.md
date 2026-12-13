@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.22.17 — 2026-12-13
+
+- **Release artefacts are signed and anchored, not only attested.** A `sign` job after publish writes keyless
+  Sigstore bundles and stamps `SHA256SUMS` into the public OpenTimestamps calendars, so the digests exist in a
+  Bitcoin block. Provenance says who built it; the log says it was signed now; the block says the digests
+  existed before it.
+
+
 ## 0.22.16 — 2026-12-13
 
 - README carries `mcp-name: io.github.gamai-io/sigil-profile`, the line the official MCP registry checks

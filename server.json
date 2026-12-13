@@ -7,12 +7,12 @@
     "url": "https://github.com/gamai-io/sigil-profile",
     "source": "github"
   },
-  "version": "0.22.16",
+  "version": "0.22.17",
   "packages": [
     {
       "registryType": "pypi",
       "identifier": "sigil-profile",
-      "version": "0.22.16",
+      "version": "0.22.17",
       "transport": {
         "type": "stdio"
       },
