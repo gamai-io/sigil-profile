@@ -4,15 +4,15 @@
   "title": "SIGIL Profile",
   "description": "Proof-carrying execution profile over MCP/A2A: gate, verify, anchor.",
   "repository": {
-    "url": "https://github.com/gamai-io/sigil",
+    "url": "https://github.com/gamai-io/sigil-profile",
     "source": "github"
   },
-  "version": "0.22.15",
+  "version": "0.22.16",
   "packages": [
     {
       "registryType": "pypi",
       "identifier": "sigil-profile",
-      "version": "0.22.15",
+      "version": "0.22.16",
       "transport": {
         "type": "stdio"
       },
